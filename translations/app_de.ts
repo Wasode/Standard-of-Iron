@@ -85,7 +85,7 @@
     </message>
     <message>
         <source>Quarrying stone</source>
-        <translation>Bricht Stein</translation>
+        <translation>Bricht Stein</translation> #komisch
     </message>
     <message>
         <source>Breaking a boulder for stone.</source>
@@ -141,7 +141,7 @@
     </message>
     <message>
         <source>Work is under way.</source>
-        <translation>Die Arbeit läuft.</translation>
+        <translation>Die Arbeit läuft.</translation> #komisch
     </message>
     <message>
         <source>Queued</source>
@@ -157,7 +157,7 @@
     </message>
     <message>
         <source>The target cannot be worked; give a new order.</source>
-        <translation>Das Ziel kann nicht bearbeitet werden; erteile einen neuen Befehl.</translation>
+        <translation>Das Ziel kann nicht bearbeitet werden; erteile einen neuen Befehl.</translation> #komisch
     </message>
     <message>
         <source>Interrupted</source>
@@ -165,7 +165,7 @@
     </message>
     <message>
         <source>Work stopped part-way; re-issue the order to resume.</source>
-        <translation>Die Arbeit brach ab; erteile den Befehl erneut, um fortzufahren.</translation>
+        <translation>Die Arbeit wurde unterbrochen; erteile den Befehl erneut, um fortzufahren.</translation>
     </message>
     <message>
         <source>%1 — %2</source>
@@ -193,7 +193,7 @@
     </message>
     <message>
         <source>Carrying its load to the barracks; it cannot be interrupted until the load is dropped off.</source>
-        <translation>Bringt seine Last zur Kaserne; kann nicht unterbrochen werden, bis die Last abgeliefert ist.</translation>
+        <translation>Bringt seine Ladung zur Kaserne; kann nicht unterbrochen werden, bis die Ladung abgeliefert ist.</translation>
     </message>
     <message>
         <source>Cannot be interrupted</source>
@@ -201,7 +201,7 @@
     </message>
     <message>
         <source>Hauling a load to the barracks. New orders wait until the load is dropped off.</source>
-        <translation>Zieht eine Last zur Kaserne. Neue Befehle warten, bis die Last abgeliefert ist.</translation>
+        <translation>Zieht eine Ladung zur Kaserne. Neue Befehle warten, bis die Ladung abgeliefert ist.</translation>
     </message>
     <message>
         <source>On the raft</source>
@@ -209,7 +209,7 @@
     </message>
     <message>
         <source>Being ferried across the river. It takes no orders until it lands.</source>
-        <translation>Wird über den Fluss gesetzt. Nimmt keine Befehle an, bis es anlegt.</translation>
+        <translation>Wird über den Fluss gesetzt. Nimmt keine Befehle an, bis es anlegt.</translation> #komisch
     </message>
 </context>
 <context>
@@ -274,7 +274,7 @@
     </message>
     <message>
         <source>Set where newly recruited units will gather</source>
-        <translation>Festlegen, wo neu ausgebildete Einheiten sammeln</translation>
+        <translation>Festlegen, wo sich neu ausgebildete Einheiten sammeln</translation>
     </message>
     <message>
         <source>Set barracks rally point</source>
@@ -286,11 +286,11 @@
     </message>
     <message>
         <source>Reserve exhausted: %1 men held, the cheapest recruit needs %2. Civilians raised at a Home deliver more men.</source>
-        <translation>Reserve erschöpft: %1 Mann vorrätig, die günstigste Rekrutierung braucht %2. In einem Haus aufgezogene Zivilisten bringen mehr Männer.</translation>
+        <translation>Reserve erschöpft: %1 Mann vorrätig, die günstigste Rekrutierung braucht %2. In einem Haus aufgezogene Zivilisten bringen mehr Männer.</translation> #komisch
     </message>
     <message>
         <source>Men this barracks still holds. Every recruit spends the men in its squad; civilians raised at a Home deliver more.</source>
-        <translation>Männer, die diese Kaserne noch vorrätig hat. Jede Rekrutierung verbraucht die Männer ihrer Einheit; in einem Haus aufgezogene Zivilisten bringen mehr.</translation>
+        <translation>Männer, die diese Kaserne noch vorrätig hat. Jede Rekrutierung verbraucht die Männer ihrer Einheit; in einem Haus aufgezogene Zivilisten bringen mehr.</translation> #komisch
     </message>
     <message>
         <source>Free queue slot: up to %1 recruits can wait in line</source>
@@ -306,7 +306,7 @@
     </message>
     <message>
         <source>Levy in %1s</source>
-        <translation>Aushebung in %1 s</translation>
+        <translation>Aushebung in %1s</translation>
     </message>
 </context>
 <context>
@@ -321,7 +321,7 @@
     </message>
     <message>
         <source>Kills</source>
-        <translation>Abschüsse</translation>
+        <translation>Abschüsse</translation> #komisch
     </message>
     <message>
         <source>Losses</source>
@@ -337,7 +337,7 @@
     </message>
     <message>
         <source>Held the Field</source>
-        <translation>Das Feld behauptet</translation>
+        <translation>Das Feld gehalten</translation>
     </message>
     <message>
         <source>Routed</source>
@@ -373,7 +373,7 @@
     </message>
     <message>
         <source>%1 fell to wild beasts and the restless dead, and are credited to no army.</source>
-        <translation>%1 fielen wilden Tieren und den ruhelosen Toten zum Opfer und werden keinem Heer angerechnet.</translation>
+        <translation>%1 fielen wilden Tieren und den ruhelosen Toten zum Opfer. Sie werden keinem Heer angerechnet.</translation>
     </message>
     <message>
         <source>Men under arms</source>
@@ -381,7 +381,7 @@
     </message>
     <message>
         <source>Goods gathered</source>
-        <translation>Gesammelte Güter</translation>
+        <translation>Gesammelte Güter</translation> #komisch
     </message>
     <message>
         <source>Infantry</source>
@@ -393,7 +393,7 @@
     </message>
     <message>
         <source>Cavalry</source>
-        <translation>Reiterei</translation>
+        <translation>Kavallerie</translation>
     </message>
     <message>
         <source>Elephants</source>
@@ -401,7 +401,7 @@
     </message>
     <message>
         <source>Siege engines</source>
-        <translation>Belagerungsgerät</translation>
+        <translation>Belagerungsgeräte</translation>
     </message>
     <message>
         <source>Healers and priests</source>
@@ -421,11 +421,11 @@
     </message>
     <message>
         <source>%1 damage dealt to troops</source>
-        <translation>%1 Schaden an Truppen</translation>
+        <translation>%1 Schaden an Truppen verursacht</translation>
     </message>
     <message>
         <source>%1 damage dealt to buildings</source>
-        <translation>%1 Schaden an Gebäuden</translation>
+        <translation>%1 Schaden an Gebäuden verursacht</translation>
     </message>
     <message>
         <source>COURSE OF THE BATTLE</source>
@@ -482,7 +482,7 @@
     </message>
     <message>
         <source>Complete the objective</source>
-        <translation>Das Ziel erfüllen</translation>
+        <translation>Erfülle die Ziele</translation>
     </message>
     <message>
         <source>Defeat Conditions</source>
@@ -490,7 +490,7 @@
     </message>
     <message>
         <source>Avoid this condition</source>
-        <translation>Diese Bedingung vermeiden</translation>
+        <translation>Diese Bedingungen vermeiden</translation>
     </message>
     <message>
         <source>Optional Objectives</source>
